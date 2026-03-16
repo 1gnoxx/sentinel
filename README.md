@@ -30,6 +30,12 @@ Sentinel is an autonomous, persistent AI assistant engineered to run locally, in
 
 If you are collaborating on or deploying this repository, follow these steps strictly.
 
+### 0. Clone the Repository
+```bash
+git clone https://github.com/1gnoxx/sentinel.git
+cd sentinel
+```
+
 ### 1. Prerequisites
 - Docker and Docker Compose installed.
 - A Groq API Key.
