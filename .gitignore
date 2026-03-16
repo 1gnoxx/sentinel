@@ -1,0 +1,15 @@
+# Security & API Keys
+.env
+credentials.json
+token.json
+
+# Databases & Local Storage
+memory.db
+/tmp/
+/workspace/
+
+# Python environments
+__pycache__/
+*.pyc
+.venv/
+venv/
